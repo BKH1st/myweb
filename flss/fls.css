@@ -8,3 +8,7 @@ table {
   table-layout: fixed;
   border: 1px solid aqua;
 }
+.img-box {
+  border: none;
+  overflow: hidden;
+}
